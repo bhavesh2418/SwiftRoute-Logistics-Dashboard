@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" width="320" height="120">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#16213e"/>
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff6b00"/>
+      <stop offset="100%" style="stop-color:#ff9500"/>
+    </linearGradient>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff6b00"/>
+      <stop offset="100%" style="stop-color:#cc4400"/>
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-color="#ff6b00" flood-opacity="0.4"/>
+    </filter>
+    <filter id="textShadow">
+      <feDropShadow dx="1" dy="1" stdDeviation="2" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="320" height="120" rx="10" fill="url(#bgGrad)"/>
+
+  <!-- Top accent bar -->
+  <rect x="0" y="0" width="320" height="4" rx="2" fill="url(#orangeGrad)"/>
+
+  <!-- Icon: Abstract truck/arrow shield -->
+  <g transform="translate(18, 15)" filter="url(#shadow)">
+    <!-- Shield shape -->
+    <path d="M 0 0 L 45 0 L 45 55 L 22.5 70 L 0 55 Z" fill="url(#shieldGrad)" rx="4"/>
+    <!-- Inner highlight -->
+    <path d="M 4 4 L 41 4 L 41 53 L 22.5 65 L 4 53 Z" fill="none" stroke="#ff9500" stroke-width="1" opacity="0.4"/>
+    <!-- Arrow right (speed/delivery symbol) -->
+    <path d="M 8 30 L 28 30 L 28 22 L 40 33 L 28 44 L 28 36 L 8 36 Z" fill="white" opacity="0.95"/>
+    <!-- Speed lines -->
+    <line x1="8" y1="24" x2="18" y2="24" stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+    <line x1="5" y1="30" x2="8" y2="30" stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+    <line x1="8" y1="36" x2="18" y2="36" stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  </g>
+
+  <!-- SR Text -->
+  <text x="78" y="62"
+    font-family="'Arial Black', 'Franklin Gothic Heavy', Impact, sans-serif"
+    font-size="52"
+    font-weight="900"
+    fill="white"
+    filter="url(#textShadow)"
+    letter-spacing="-1">SR</text>
+
+  <!-- Orange accent under SR -->
+  <rect x="78" y="68" width="74" height="4" rx="2" fill="url(#orangeGrad)"/>
+
+  <!-- Vertical divider -->
+  <rect x="168" y="20" width="2" height="80" rx="1" fill="#ff6b00" opacity="0.5"/>
+
+  <!-- Company name -->
+  <text x="182" y="48"
+    font-family="'Arial', sans-serif"
+    font-size="22"
+    font-weight="800"
+    fill="white"
+    letter-spacing="3">LOGISTICS</text>
+
+  <!-- Tagline -->
+  <text x="182" y="72"
+    font-family="'Arial', sans-serif"
+    font-size="11"
+    fill="#ff9500"
+    letter-spacing="5"
+    font-weight="600">SOLUTIONS</text>
+
+  <!-- Bottom tagline -->
+  <text x="182" y="95"
+    font-family="'Arial', sans-serif"
+    font-size="9"
+    fill="#8899aa"
+    letter-spacing="1.5">FAST · RELIABLE · GLOBAL</text>
+
+  <!-- Bottom right dot decoration -->
+  <circle cx="300" cy="100" r="3" fill="#ff6b00" opacity="0.6"/>
+  <circle cx="310" cy="100" r="3" fill="#ff6b00" opacity="0.3"/>
+</svg>
